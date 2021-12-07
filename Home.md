@@ -14,7 +14,7 @@
 * [Miro Board](https://miro.com/app/board/uXjVOeyLASE=/) - Brainstorming board for Prototype and Journey Map development
 * [Miro Board](https://miro.com/app/board/o9J_l2gNnC8=/) - Original board used for weekly meetings
 
-Spreadsheets
+**Spreadsheets**
 * [Counties list](https://docs.google.com/spreadsheets/d/1-TUdcbwz_-KznOoetIKaw5_LIoKRamjmHAyX9_TY9Ws/edit?usp=sharing)
 * [Crimes list](https://docs.google.com/spreadsheets/d/1GUCQHuSA4-aFXSOOXaxK436yqXH3zsCT4wOb5_MPHLw/edit?usp=sharing)
 
