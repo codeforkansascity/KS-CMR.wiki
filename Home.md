@@ -14,6 +14,10 @@
 * [Miro Board](https://miro.com/app/board/uXjVOeyLASE=/) - Brainstorming board for Prototype and Journey Map development
 * [Miro Board](https://miro.com/app/board/o9J_l2gNnC8=/) - Original board used for weekly meetings
 
+Spreadsheets
+* [Counties list](https://docs.google.com/spreadsheets/d/1-TUdcbwz_-KznOoetIKaw5_LIoKRamjmHAyX9_TY9Ws/edit?usp=sharing)
+* [Crimes list](https://docs.google.com/spreadsheets/d/1GUCQHuSA4-aFXSOOXaxK436yqXH3zsCT4wOb5_MPHLw/edit?usp=sharing)
+
 **Legal Resources**
 * [KS District Court Records Search](https://www.kscourts.org/Ecourt/District-Court-Records) - provides information about where to look up records for different KS district courts
 * [KLS page](https://www.kansaslegalservices.org/node/1915/facts-about-expungement-kansas) about the expungement process in KS
