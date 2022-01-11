@@ -3,6 +3,8 @@
 # Project Assets
 **[Project Canvas](https://docs.google.com/document/d/1_VnEqvHmcDrDYhPi_ibvth6_y7zOnOfdPpGuanuXDSM/edit?usp=sharing)**
 
+**[Monday Night - Documenting Process for 4 Counties](https://miro.com/app/board/uXjVOeBphTw=/)
+
 **Document Repositories**
 * [Google Drive](https://drive.google.com/drive/folders/1pG1EMBbNNmswbz6RxroPKtd4y-BYh7PD?usp=sharing) (Project Leaders)
 * [Google Drive](https://drive.google.com/drive/folders/1PVCEXKOEvzZxkFvLvw2tiPMpB8_FOd3v?usp=sharing) (Volunteers)
