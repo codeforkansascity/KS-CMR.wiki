@@ -1,7 +1,7 @@
 # Project goals
 
 # Project Assets
-* [Project Canvas](https://docs.google.com/document/d/1_VnEqvHmcDrDYhPi_ibvth6_y7zOnOfdPpGuanuXDSM/edit?usp=sharing)**
+* **[Project Canvas](https://docs.google.com/document/d/1_VnEqvHmcDrDYhPi_ibvth6_y7zOnOfdPpGuanuXDSM/edit?usp=sharing)**
 
 * [Monday Night - Documenting Process for 4 Counties](https://miro.com/app/board/uXjVOeBphTw=/)
 
