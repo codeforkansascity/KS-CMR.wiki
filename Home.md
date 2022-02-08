@@ -21,6 +21,7 @@
 **Spreadsheets**
 * [Counties list](https://docs.google.com/spreadsheets/d/1-TUdcbwz_-KznOoetIKaw5_LIoKRamjmHAyX9_TY9Ws/edit?usp=sharing)
 * [Crimes list](https://docs.google.com/spreadsheets/d/1GUCQHuSA4-aFXSOOXaxK436yqXH3zsCT4wOb5_MPHLw/edit?usp=sharing)
+* [Field List 7-Feb-2022](https://docs.google.com/spreadsheets/d/1Dj3pxT1ldC3WHaelag9p7khBbJdR0VfJq3n7nZAtnnM/edit#gid=0)
 
 **Legal Resources**
 * [KS District Court Records Search](https://www.kscourts.org/Ecourt/District-Court-Records) - provides information about where to look up records for different KS district courts
