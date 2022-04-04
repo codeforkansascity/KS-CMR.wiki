@@ -28,6 +28,7 @@
 * [KS District Court Records Search](https://www.kscourts.org/Ecourt/District-Court-Records) - provides information about where to look up records for different KS district courts
 * [KLS page](https://www.kansaslegalservices.org/node/1915/facts-about-expungement-kansas) about the expungement process in KS
 * KS [Expungement statute](https://www.ksrevisor.org/statutes/chapters/ch21/021_066_0014.html)
+* Kansas Judicial Council [forms](https://www.kansasjudicialcouncil.org/legal-forms/expungement-adult) for expungement
 
 # Road Map
 
