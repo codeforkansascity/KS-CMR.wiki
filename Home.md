@@ -2,6 +2,7 @@
 
 # Project Assets
 * **[Project Canvas](https://docs.google.com/document/d/1_VnEqvHmcDrDYhPi_ibvth6_y7zOnOfdPpGuanuXDSM/edit?usp=sharing)**
+* [Document](https://docs.google.com/document/d/1qcZRlxbYv0b1syJxcc5cyKGAiEtlq95-83kK7wUj1ME/edit?usp=sharing) containing current prototype question language - meant to be shared for feedback
 
 * [Monday Night - Documenting Process for 4 Counties](https://miro.com/app/board/uXjVOeBphTw=/)
 
