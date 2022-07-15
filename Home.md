@@ -19,6 +19,14 @@
 * [Google Drive](https://drive.google.com/drive/folders/1PVCEXKOEvzZxkFvLvw2tiPMpB8_FOd3v?usp=sharing) (Volunteers)
 
 **Miro Boards**
+* [Miro Board](https://miro.com/app/board/uXjVO58Yq9s=/) - [IN PROGRESS] Jotform logic documentation for v2 conversion
+* [Miro Board](https://miro.com/app/board/uXjVOeBphTw=/) - [COMPLETE] Original prototype logic map
+* [Miro Board](https://miro.com/app/board/uXjVOeyLAVM=/) - [INCOMPLETE] Documentation of where to find relevant case details using different court record systems
+* [Miro Board](https://miro.com/app/board/o9J_lghhFWM=/) - [OLD] Journey map
+* [Miro Board](https://miro.com/app/board/o9J_l2gNnC8=/) - [OLD] Original board used for weekly meeting notes
+* [Miro Board](https://miro.com/app/board/uXjVOeyLASE=/) - [OLD] Site map brainstorming
+* [Miro Board](https://miro.com/app/board/o9J_lghg32w=/) - [OLD] Initial, partial prototype logic map
+
 * [Miro Board](https://miro.com/app/board/o9J_lghg32w=/) - Prototype site map
 * [Miro Board](https://miro.com/app/board/o9J_lghhFWM=/) - Journey map for users
 * [Miro Board](https://miro.com/app/board/uXjVOeBphTw=/) - Map of process for submitting and processing expungement request from the perspective of the DA and court clerk
