@@ -10,9 +10,8 @@
 
 # Project Assets
 * **[Project Canvas](https://docs.google.com/document/d/1_VnEqvHmcDrDYhPi_ibvth6_y7zOnOfdPpGuanuXDSM/edit?usp=sharing)**
+* KC Digital Drive [project page](https://www.kcdigitaldrive.org/project/clear-my-record-expungement-project/) with link to current prototype
 * [Document](https://docs.google.com/document/d/1qcZRlxbYv0b1syJxcc5cyKGAiEtlq95-83kK7wUj1ME/edit?usp=sharing) containing current prototype question language - meant to be shared for feedback
-
-* [Monday Night - Documenting Process for 4 Counties](https://miro.com/app/board/uXjVOeBphTw=/)
 
 **Document Repositories**
 * [Google Drive](https://drive.google.com/drive/folders/1pG1EMBbNNmswbz6RxroPKtd4y-BYh7PD?usp=sharing) (Project Leaders)
