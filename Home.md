@@ -27,14 +27,6 @@
 * [Miro Board](https://miro.com/app/board/uXjVOeyLASE=/) - [OLD] Site map brainstorming
 * [Miro Board](https://miro.com/app/board/o9J_lghg32w=/) - [OLD] Initial, partial prototype logic map
 
-* [Miro Board](https://miro.com/app/board/o9J_lghg32w=/) - Prototype site map
-* [Miro Board](https://miro.com/app/board/o9J_lghhFWM=/) - Journey map for users
-* [Miro Board](https://miro.com/app/board/uXjVOeBphTw=/) - Map of process for submitting and processing expungement request from the perspective of the DA and court clerk
-* [Miro Board](https://miro.com/app/board/uXjVOeyLAUQ=/) - Map of logic for determining eligibility for expungement
-* [Miro Board](https://miro.com/app/board/uXjVOeyLAVM=/) - Map of data sources required for software to work
-* [Miro Board](https://miro.com/app/board/uXjVOeyLASE=/) - Brainstorming board for Prototype and Journey Map development
-* [Miro Board](https://miro.com/app/board/o9J_l2gNnC8=/) - Original board used for weekly meetings
-
 **Spreadsheets**
 * [Counties list](https://docs.google.com/spreadsheets/d/1-TUdcbwz_-KznOoetIKaw5_LIoKRamjmHAyX9_TY9Ws/edit?usp=sharing)
 * [Crimes list](https://docs.google.com/spreadsheets/d/1GUCQHuSA4-aFXSOOXaxK436yqXH3zsCT4wOb5_MPHLw/edit?usp=sharing)
