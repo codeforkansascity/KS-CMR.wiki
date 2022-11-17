@@ -21,6 +21,7 @@
 * [Miro Board](https://miro.com/app/board/uXjVO58Yq9s=/) - [IN PROGRESS] Jotform logic documentation for v2 conversion
 * [Miro Board](https://miro.com/app/board/uXjVOeBphTw=/) - [COMPLETE] Original prototype logic map
 * [Miro Board](https://miro.com/app/board/uXjVOeyLAVM=/) - [INCOMPLETE] Documentation of where to find relevant case details using different court record systems
+* [Miro Board](https://miro.com/app/board/o9J_lC2CmpE=/) - [OLD] Design board
 * [Miro Board](https://miro.com/app/board/o9J_lghhFWM=/) - [OLD] Journey map
 * [Miro Board](https://miro.com/app/board/o9J_l2gNnC8=/) - [OLD] Original board used for weekly meeting notes
 * [Miro Board](https://miro.com/app/board/uXjVOeyLASE=/) - [OLD] Site map brainstorming
